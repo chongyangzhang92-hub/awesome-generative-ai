@@ -300,6 +300,8 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 - [Hive](https://github.com/aden-hive/hive) - An open-source multi-agent framework with auto-generated graphs, evolution loops, and MCP integration. #opensource
 - [Multica](https://multica.ai/) - A self-hostable workspace for assigning tasks to AI coding agents and tracking their progress alongside human teammates.
 
+- [codex go](https://github.com/chongyangzhang92-hub/codex-go) - Open-source Android Codex CLI & mobile AI agent bringing Skydive-grade real-time voice and isolated background virtual-screen control to any LLM without requiring a ChatGPT login (plus iOS and HarmonyOS apps). #opensource
+
 ### Custom assistants
 
 - [Poe](https://poe.com/) - Poe gives access to a variety of bots.
